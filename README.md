@@ -49,7 +49,6 @@ Halo Screen Recorder is actively being developed. Recording reliability, perform
 
 - Name: Halo Screen Recorder
 - Package: "com.halo.dip"
-- Version: 1.05.4-beta
 - Platform: Android
 
 🤝 Contributions
